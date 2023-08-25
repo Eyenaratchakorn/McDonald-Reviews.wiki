@@ -1,1 +1,1 @@
-Welcome to the McDonald-Reviews wiki!
+Welcome to the McDonald-Reviews!
